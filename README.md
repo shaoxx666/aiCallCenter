@@ -92,9 +92,9 @@
   </tr>
 </table>
 
-## 在线Demo
-- 话务系统在线 Demo：http://www.xaicall.com/ui   （自动登陆账号为普通用户权限）
-- 工单系统在线 Demo：http://www.xaicall.com/tk（自动登陆账号为普通用户权限）
+## 系统在线体验 （自动登陆账号为普通用户权限）
+- 话务系统在线 Demo：http://www.xaicall.com/ui
+- 工单系统在线 Demo：http://www.xaicall.com/tk
 
 ## 应用案例
 - **产品演进** 本团队深耕呼叫中心行业经验15年，大模型呼叫中心迭代5年以上由早期智能客服项目，演进到以python为核心的大模型产品，于近期再次迭代到以java为主要架构的产品
